@@ -1,4 +1,4 @@
-/* Базові налаштування (Змінні для кольорів) */
+
 :root {
   --primary: #fdba12;
   --dark-blue: #1c2733;
@@ -19,7 +19,7 @@ body {
   color: var(--text-main);
   background-color: var(--bg-light);
   line-height: 1.6;
-  overflow-x: hidden; /* ДОДАНО: Обрізає все, що вилазить вбік */
+  overflow-x: hidden; 
 }
 
 .container {
@@ -28,7 +28,7 @@ body {
   padding: 0 20px;
 }
 
-/* Кнопки */
+
 .btn {
   display: inline-block;
   padding: 12px 24px;
@@ -66,7 +66,7 @@ body {
   margin-top: 15px;
 }
 
-/* Навігація */
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -102,7 +102,7 @@ body {
   font-weight: 500;
 }
 
-/* Головний екран (Hero) */
+
 .hero {
   background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
@@ -157,7 +157,7 @@ body {
   opacity: 0.8;
 }
 
-/* Картка Провідниці */
+
 .founder-wrapper {
   margin-top: -80px;
   padding: 0 20px;
@@ -210,7 +210,7 @@ body {
   gap: 15px;
 }
 
-/* Як ми працюємо */
+
 .how-it-works {
   padding: 100px 0;
   background-color: var(--bg-light);
@@ -273,7 +273,7 @@ body {
   color: var(--text-light);
 }
 
-/* Колекція боксів */
+
 .boxes-collection {
   padding: 80px 0;
   background-color: var(--bg-light);
@@ -417,7 +417,7 @@ body {
   margin-top: 30px;
 }
 
-/* Банер "Особлива подія" */
+
 .special-event {
   background-color: #111111;
   color: var(--white);
@@ -459,7 +459,7 @@ body {
   background-color: #7a460e;
 }
 
-/* Секція Блогу */
+
 .blog-section {
   padding: 80px 0 60px 0;
   background-color: var(--bg-light);
@@ -504,7 +504,7 @@ body {
   line-height: 1.5;
 }
 
-/* Наші переваги (ТІЛЬКИ ТЕКСТ, СІРА РАМКА) */
+
 .advantages-section {
   background-color: #f4f6f8;
   padding: 100px 0;
@@ -567,7 +567,7 @@ body {
   line-height: 1.6;
 }
 
-/* Відгуки та партнери */
+
 .testimonials {
   padding: 80px 0 100px;
   background-color: #fafafa;
@@ -629,7 +629,7 @@ body {
   margin-bottom: 30px;
 }
 
-/* Крапки слайдера */
+
 .carousel-dots {
   display: flex;
   justify-content: center;
@@ -652,7 +652,7 @@ body {
   border-radius: 4px;
 }
 
-/* Підвал */
+
 .site-footer {
   background-color: #0a0a0a;
   color: #e0e0e0;
@@ -741,13 +741,13 @@ body {
   color: #e0e0e0;
   padding-top: 15px;
 }
-/* --- СТИЛІ ДЛЯ БУРГЕРА (Ховаємо на ПК) --- */
+
 .burger {
   display: none;
   flex-direction: column;
   gap: 5px;
   cursor: pointer;
-  z-index: 100; /* Щоб бургер був завжди поверх меню */
+  z-index: 100; 
 }
 
 .burger .line {
@@ -757,7 +757,7 @@ body {
   transition: all 0.3s ease;
 }
 
-/* Анімація бургера в хрестик при кліку */
+
 .burger.active .line:nth-child(1) {
   transform: translateY(8px) rotate(45deg);
 }
@@ -768,7 +768,7 @@ body {
   transform: translateY(-8px) rotate(-45deg);
 }
 
-/* Адаптивність */
+
 @media (max-width: 1024px) {
   .blog-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -776,36 +776,36 @@ body {
 }
 
 @media (max-width: 900px) {
-  /* --- ДОДАНО: АДАПТИВ НАВІГАЦІЇ --- */
+  
   .burger {
-    display: flex; /* Показуємо бургер */
+    display: flex; 
   }
 
   .nav-links {
-    position: fixed; /* Було absolute. Fixed зафіксує меню на екрані, навіть якщо гортати сайт вниз */
-    top: 70px; /* Відступ на висоту шапки */
-    bottom: 0; /* Меню тягнеться до самого низу екрану */
+    position: fixed; 
+    top: 70px;
+    bottom: 0; 
     right: -100%;
     flex-direction: column;
     background-color: var(--dark-blue);
     width: 100%;
     text-align: center;
     transition: right 0.4s ease;
-    padding-top: 40px; /* Трохи опустимо посилання зверху */
-    gap: 30px; /* Збільшимо відстань між кнопками для зручності натискання пальцем */
+    padding-top: 40px; 
+    gap: 30px; 
     z-index: 99;
   }
 
-  /* Цей клас додає JS, коли ми клікаємо на бургер */
+
   .nav-links.active {
-    right: 0; /* Меню виїжджає на екран */
+    right: 0;
   }
 
   .contact-btn {
-    display: none; /* Ховаємо кнопку Contact на телефонах, щоб не заважала */
+    display: none; 
   }
 
-  /* --- ТВІЙ СТАРИЙ АДАПТИВ --- */
+ 
   .founder-card,
   .steps-container,
   .advantages-container {
@@ -842,4 +842,192 @@ body {
   .event-content h2 {
     font-size: 28px;
   }
+}
+
+.subscription-section {
+  padding: 60px 0;
+  background-color: var(--dark-blue);
+  color: var(--white);
+  text-align: center;
+}
+.subscription-wrap {
+  max-width: 550px;
+  margin: 0 auto;
+}
+.subscription-wrap h3 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: var(--primary);
+}
+.subscription-wrap p {
+  font-size: 15px;
+  margin-bottom: 30px;
+  color: #b0bec5;
+}
+.form-group {
+  margin-bottom: 20px;
+  text-align: left;
+  position: relative;
+}
+#subscriptionForm input {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 15px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--white);
+  outline: none;
+  transition: all 0.3s ease;
+}
+#subscriptionForm input:focus {
+  border-color: var(--primary);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+.error-msg {
+  color: #ff5252;
+  font-size: 12px;
+  display: block;
+  margin-top: 5px;
+  font-weight: 500;
+}
+#subscriptionForm .btn {
+  width: 100%;
+  background-color: var(--primary);
+  color: var(--dark-blue);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  padding: 14px;
+}
+#subscriptionForm .btn:hover {
+  background-color: var(--white);
+  color: var(--dark-blue);
+}
+.form-response {
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 16px;
+}
+.form-response.success { color: #4caf50; }
+.form-response.error { color: #ff5252; }
+
+
+
+
+footer, .footer, .site-footer {
+    display: none !important;
+}
+
+
+footer:last-of-type, .footer:last-of-type, .site-footer:last-of-type {
+    display: block !important;
+}
+
+
+.promo-section {
+    padding: 60px 0;
+    background: linear-gradient(135deg, rgba(253, 186, 18, 0.08) 0%, rgba(255, 255, 255, 0.6) 100%);
+
+    border-bottom: 2px dashed rgba(208, 163, 49, 0.4);
+    position: relative;
+}
+.promo-badge {
+    background: #e63946;
+    color: #fff;
+    display: inline-block;
+    padding: 6px 16px;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 10px rgba(230,57,70,0.3);
+}
+.promo-card {
+    display: flex;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border: 2px solid var(--primary);
+}
+.promo-img-wrap {
+    flex: 1;
+    max-width: 400px;
+}
+.promo-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.promo-info {
+    flex: 2;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.promo-info h2 {
+    font-size: 28px;
+    color: var(--dark-blue);
+    margin-bottom: 15px;
+}
+.promo-footer {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 16px;
+}
+.new-price {
+    font-size: 22px;
+    color: #e63946;
+    font-weight: 700;
+}
+.promo-abv {
+    background: rgba(0, 0, 0, 0.05);
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: -10px 0 40px 0;
+}
+.filter-btn {
+    display: inline-block;
+    padding: 10px 22px;
+    text-decoration: none;
+    color: var(--dark-blue);
+    background: #fff;
+    border: 2px solid #e2e8f0;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+.filter-btn:hover, .filter-btn.active {
+    background: var(--dark-blue);
+    color: #fff;
+    border-color: var(--dark-blue);
+    box-shadow: 0 4px 12px rgba(28,39,51,0.2);
+}
+
+@media (max-width: 768px) {
+    .promo-card { flex-direction: column; }
+    .promo-img-wrap { max-width: 100%; height: 250px; }
+    .promo-info { padding: 20px; }
+    .filter-buttons { flex-direction: column; align-items: stretch; }
+    .filter-btn { text-align: center; }
 }
